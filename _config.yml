@@ -7,10 +7,11 @@ brand_name: "Web"
 brand_tail: "kuznia"
 title: "WebKuznia"
 
-# Repo webkuznia/webkuznia.github.io -> https://webkuznia.github.io/ (baseurl "")
+# Now: repo volodimir-briatko/website -> https://volodimir-briatko.github.io/website/
+# Later on webkuznia/webkuznia.github.io: url "https://webkuznia.github.io", baseurl ""
 # Any other repo name (e.g. "studio") -> baseurl: "/studio".
-url: "https://webkuznia.github.io"
-baseurl: ""
+url: "https://volodimir-briatko.github.io"
+baseurl: "/website"
 
 contact:
   telegram: "volodimirbryatko"
