@@ -520,3 +520,5 @@ ol { list-style: none; }
 .sec--dark .logos, .sec--dark .logos li { border-color: var(--dark-line); }
 .sec--dark .logos li:hover { background: var(--dark-2); }
 fieldset { min-width: 0; } .form > *, .form__row > * { min-width: 0; }
+.pf-grid > .pf:last-child:nth-child(3n+1) { grid-column: 1 / -1; }
+@media (max-width: 1060px) { .pf-grid > .pf:last-child:nth-child(3n+1) { grid-column: auto; } }

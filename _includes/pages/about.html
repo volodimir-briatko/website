@@ -53,7 +53,7 @@
       <h2 id="stack-title" class="h2">{{ ap.stack.title }}</h2>
     </div>
     <ul class="logos">
-      {%- assign logos = "php:PHP,mysql:MySQL,javascript:JavaScript,react:React,html5:HTML5,wordpress:WordPress,woocommerce:WooCommerce,OC:OpenCart,elementor:Elementor,framer:Framer,webflow:Webflow,hubspot:HubSpot,figma:Figma,gsap:GSAP,googletagmanager:Tag Manager,googleanalytics:GA4,github:GitHub,claude:Claude" | split: ',' -%}
+      {%- assign logos = "php:PHP,mysql:MySQL,javascript:JavaScript,html5:HTML5,wordpress:WordPress,woocommerce:WooCommerce,OC:OpenCart,elementor:Elementor,framer:Framer,webflow:Webflow,hubspot:HubSpot,figma:Figma,gsap:GSAP,googletagmanager:Tag Manager,googleanalytics:GA4,github:GitHub,lighthouse:PageSpeed,claude:Claude" | split: ',' -%}
       {%- for l in logos %}{%- assign p = l | split: ':' -%}
       <li>{% if p[0] == 'OC' %}<span class="glyph" aria-hidden="true">OC</span>{% else %}<img src="{{ '/assets/icons/' | append: p[0] | append: '.svg' | relative_url }}" alt="" width="26" height="26">{% endif %}{{ p[1] }}</li>
       {%- endfor %}

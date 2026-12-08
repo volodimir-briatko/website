@@ -42,7 +42,7 @@
       <a class="more" href="{{ L | append: '/platforms/' | relative_url }}">{{ t.nav[2].label }}</a>
     </div>
     <ul class="logos">
-      {%- assign logos = "wordpress:WordPress,woocommerce:WooCommerce,OC:OpenCart,elementor:Elementor,gutenberg:Gutenberg,framer:Framer,webflow:Webflow,hubspot:HubSpot,figma:Figma,gsap:GSAP,shopify:Shopify,react:React" | split: ',' -%}
+      {%- assign logos = "wordpress:WordPress,woocommerce:WooCommerce,OC:OpenCart,elementor:Elementor,gutenberg:Gutenberg,framer:Framer,webflow:Webflow,hubspot:HubSpot,figma:Figma,gsap:GSAP,bricks:Bricks,modx:MODX" | split: ',' -%}
       {%- for l in logos %}{%- assign p = l | split: ':' -%}
       <li>{% if p[0] == 'OC' %}<span class="glyph" aria-hidden="true">OC</span>{% else %}<img src="{{ '/assets/icons/' | append: p[0] | append: '.svg' | relative_url }}" alt="" width="26" height="26">{% endif %}{{ p[1] }}</li>
       {%- endfor %}

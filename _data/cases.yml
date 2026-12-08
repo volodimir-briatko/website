@@ -2,19 +2,6 @@
 # tags drive the filter on /work/: wordpress, elementor, custom, framer, ecommerce, animation
 # featured: true -> shown on the home page (in this order).
 
-- id: dept5
-  name: Dept5
-  domain: dept5.com
-  url: https://dept5.com/
-  long: true
-  featured: true
-  stack: [WordPress, Custom theme, Gutenberg]
-  tags: [wordpress, custom]
-  sector: { en: "Digital production", uk: "Цифровий продакшн" }
-  desc:
-    en: "Dark, type-led site for a production house that ships banners, video and motion for big launches. Custom theme, every section an editable Gutenberg block."
-    uk: "Темний, побудований на типографіці сайт для продакшну, що робить банери, відео та моушн для великих запусків. Власна тема, кожна секція — редагований блок Gutenberg."
-
 - id: vidicorp
   name: Vidi Corp
   domain: vidi-corp.com
@@ -109,36 +96,13 @@
   domain: mcguiganhouse.com.au
   url: https://mcguiganhouse.com.au/
   long: true
+  featured: true
   stack: [WordPress, Elementor Pro]
   tags: [wordpress, elementor]
   sector: { en: "Private estate · Australia", uk: "Приватна садиба · Австралія" }
   desc:
     en: "Stays, weddings and events for a Hunter Valley estate, with a date search for bookings right in the first screen."
     uk: "Проживання, весілля та події для садиби в Гантер-Веллі, з пошуком дат для бронювання прямо на першому екрані."
-
-- id: withstand
-  name: Withstand Lawyers
-  domain: withstandlawyers.com.au
-  url: https://www.withstandlawyers.com.au/
-  long: true
-  stack: [WordPress, Elementor Pro]
-  tags: [wordpress, elementor]
-  sector: { en: "Personal injury law · Australia", uk: "Юридична фірма · Австралія" }
-  desc:
-    en: "Lead-focused law firm site: claim types, reviews and a free assessment form for two states."
-    uk: "Сайт юридичної фірми, заточений на заявки: типи справ, відгуки й форма безкоштовної оцінки для двох штатів."
-
-- id: goodfeet
-  name: The Good Feet Store
-  domain: goodfeetstore.com.au
-  url: https://goodfeetstore.com.au/
-  long: true
-  stack: [WordPress, Elementor Pro]
-  tags: [wordpress, elementor, ecommerce]
-  sector: { en: "Retail store · Australia", uk: "Магазин · Австралія" }
-  desc:
-    en: "Storefront for arch supports: product grid by concern, bundles and a store-wide offer bar."
-    uk: "Вітрина ортопедичних устілок: товари за проблемою, набори та акційна смуга на всьому сайті."
 
 - id: arterie
   name: The Arterie
@@ -164,18 +128,6 @@
     en: "Divi site for a California pool and backyard builder: project gallery, financing and a quote request."
     uk: "Сайт на Divi для будівельника басейнів у Каліфорнії: галерея проєктів, фінансування та запит кошторису."
 
-- id: gensol
-  name: Gensol
-  domain: gensoldev.com
-  url: https://gensoldev.com
-  long: false
-  stack: [SPA, JavaScript, Animations]
-  tags: [custom, animation]
-  sector: { en: "IT product studio", uk: "IT-студія продуктів" }
-  desc:
-    en: "Single-page app for an IT product studio: full-screen scenes and animated type, no page reloads."
-    uk: "Односторінковий застосунок для IT-студії: повноекранні сцени та анімована типографіка без перезавантажень."
-
 - id: catexchange
   name: Cat Exchange
   domain: cat-exchange.com
@@ -187,3 +139,39 @@
   desc:
     en: "Exchange office site with a live rate calculator, a rates table and a one-tap handoff to WhatsApp or Telegram."
     uk: "Сайт обмінника з калькулятором курсу, таблицею курсів і переходом у WhatsApp чи Telegram в один дотик."
+
+- id: flyingfox
+  name: FlyingFox
+  domain: flyingfox.io
+  url: https://flyingfox.io/
+  long: true
+  stack: [WordPress, Elementor Pro]
+  tags: [wordpress, elementor]
+  sector: { en: "Crypto on-ramp · Canada", uk: "Купівля криптовалюти · Канада" }
+  desc:
+    en: "Site for a Canadian service that sells crypto for Canadian dollars: how it works, compliance pages and a sign-up path on every screen."
+    uk: "Сайт канадського сервісу купівлі криптовалюти за канадські долари: як це працює, сторінки комплаєнсу та шлях до реєстрації на кожному екрані."
+
+- id: projence
+  name: Projence
+  domain: projence.com.au
+  url: https://projence.com.au/
+  long: true
+  stack: [WordPress, Elementor Pro]
+  tags: [wordpress, elementor]
+  sector: { en: "Project management · Australia", uk: "Управління проєктами · Австралія" }
+  desc:
+    en: "Dark, photo-led site for an infrastructure project management firm: services, sectors and a slider of featured projects."
+    uk: "Темний сайт на фотографіях для компанії з управління інфраструктурними проєктами: послуги, галузі та слайдер ключових проєктів."
+
+- id: micronbrane
+  name: Micronbrane Medical
+  domain: micronbrane.com
+  url: https://micronbrane.com/
+  long: true
+  stack: [WordPress, Elementor Pro]
+  tags: [wordpress, elementor]
+  sector: { en: "Medical diagnostics", uk: "Медична діагностика" }
+  desc:
+    en: "Science-heavy site for a diagnostics company: product pages, research quotes and complex process diagrams kept readable."
+    uk: "Науковий сайт компанії з медичної діагностики: сторінки продуктів, цитати дослідників і складні схеми процесів, які легко читати."

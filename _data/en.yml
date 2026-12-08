@@ -93,7 +93,7 @@ home:
     title: "Live sites we built,"
     title_soft: "mostly from a blank file."
     lead: "Agencies, law firms, travel, retail and B2B. Hover a screen to scroll the real page."
-    more: "All 15 projects"
+    more: "All 14 projects"
   code:
     eyebrow: "Custom code"
     title: "When a plugin doesn't exist,"
@@ -154,7 +154,7 @@ services_page:
     - id: stores
       title: "Online stores"
       text: "Stores that sell: catalogue, checkout, payments, delivery and the feeds ads need."
-      icons: [woocommerce, wordpress, shopify]
+      icons: [woocommerce, wordpress]
       items:
         - { title: "WooCommerce stores", text: "Child themes, template overrides, custom checkout and one-click ordering." }
         - { title: "OpenCart stores", text: "Custom modules, size tables, homepage redesigns, version upgrades." }
@@ -208,11 +208,11 @@ work_page:
   hero:
     crumb: "Work"
     eyebrow: "Selected work"
-    title: "Fifteen live sites, built from scratch."
+    title: "Fourteen live sites, built from scratch."
     lead: "A selection of the 50+ sites launched since 2008. Hover a screen to scroll the real page, click to open it live. Some of our best work is under NDA and not shown here."
     facts:
       - { n: "50+", l: "sites launched" }
-      - { n: "15", l: "shown here" }
+      - { n: "14", l: "shown here" }
       - { n: "6", l: "countries" }
   filter_label: "Filter projects"
   filters:
@@ -221,7 +221,6 @@ work_page:
     - { tag: custom, label: "Custom code" }
     - { tag: elementor, label: "Elementor" }
     - { tag: framer, label: "Framer" }
-    - { tag: ecommerce, label: "E-commerce" }
     - { tag: animation, label: "Animation" }
   nda:
     eyebrow: "Under NDA"
@@ -236,7 +235,7 @@ platforms_page:
     title: "Any platform. The right one for the job."
     lead: "We don't sell one tool. A store needs a different engine than a landing page, and a site your team edits daily needs a different setup than one that changes twice a year."
     facts:
-      - { n: "15+", l: "platforms and builders" }
+      - { n: "10+", l: "platforms and builders" }
       - { n: "10", l: "years on WordPress" }
       - { n: "6", l: "years in e-commerce" }
   list:
@@ -249,9 +248,7 @@ platforms_page:
     - { icon: webflow, name: "Webflow", kind: "Site builder", text: "Visual builds with a clean CMS for marketing teams.", points: ["CMS collections", "Interactions", "Migrations"] }
     - { icon: hubspot, name: "HubSpot", kind: "CMS and CRM", text: "Pages, templates and forms that feed straight into HubSpot CRM.", points: ["Themes and modules", "Forms and workflows", "CRM integration"] }
     - { icon: "", glyph: "D", name: "Divi, WPBakery, Bricks", kind: "Page builders", text: "We support and extend sites built on any WordPress builder.", points: ["Bug fixes", "Speed work", "Redesign in place"] }
-    - { icon: shopify, name: "Shopify, Wix, Tilda", kind: "Hosted builders", text: "Edits, sections, integrations and moves between platforms.", points: ["Theme edits", "Apps and scripts", "Migration to WordPress"] }
     - { icon: modx, name: "MODX, Simpla, Diafan", kind: "Older CMS", text: "Legacy sites kept alive, or moved to a modern stack without losing content.", points: ["Support", "PHP updates", "Migrations"] }
-    - { icon: react, name: "Custom code", kind: "PHP · JS · React", text: "When no platform fits: PHP, MySQL, REST APIs, React and single-page apps.", points: ["REST APIs", "SPAs", "Admin tools"] }
   how:
     eyebrow: "How we choose"
     title: "Three questions pick the platform."
