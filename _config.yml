@@ -7,10 +7,10 @@ brand_name: "Briatko"
 brand_tail: "studio"
 title: "Briatko Studio"
 
-# Repo named volodimir-briatko.github.io -> keep baseurl "".
+# Repo "website" -> https://volodimir-briatko.github.io/website/
 # Any other repo name (e.g. "studio") -> baseurl: "/studio".
 url: "https://volodimir-briatko.github.io"
-baseurl: ""
+baseurl: "/website"
 
 contact:
   telegram: "volodimirbryatko"

@@ -25,8 +25,8 @@
 
 ## Публикация на GitHub Pages
 
-- Репозиторий `volodimir-briatko.github.io`: `baseurl: ""` (как сейчас), сайт будет на `https://volodimir-briatko.github.io/`.
-- Репозиторий с другим именем, например `studio`: поставьте `baseurl: "/studio"`.
+- Сейчас репозиторий `website`, `baseurl: "/website"`, сайт: `https://volodimir-briatko.github.io/website/`.
+- Если переименуете репозиторий в `volodimir-briatko.github.io`, поставьте `baseurl: ""`.
 - Settings → Pages → Deploy from a branch → `main` / root. Jekyll GitHub соберёт сам.
 
 ## Локальный просмотр без Ruby
