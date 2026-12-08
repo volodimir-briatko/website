@@ -135,8 +135,8 @@ button, input, select, textarea { font: inherit; color: inherit; }
 }
 .brand:hover .brand__mark { transform: translateY(-1px); }
 .brand__mark svg { width: 28px; height: 28px; }
-.logo-mark__head { transition: transform .3s var(--ease); transform-box: fill-box; transform-origin: 100% 100%; }
-.brand:hover .logo-mark__head { transform: rotate(-14deg); }
+.logo-mark__head { transition: transform .3s var(--ease); transform-box: fill-box; transform-origin: 50% 100%; }
+.brand:hover .logo-mark__head { transform: rotate(-10deg); }
 .brand__tail { font-weight: 400; color: var(--muted); }
 .nav { margin-left: auto; }
 .nav__list { display: flex; gap: 4px; }
