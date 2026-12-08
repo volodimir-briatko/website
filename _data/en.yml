@@ -140,6 +140,15 @@ services_page:
       - { n: "24 h", l: "to an estimate" }
       - { n: "Same day", l: "for urgent fixes" }
   groups:
+    - id: improve
+      title: "Fixes and improvements"
+      text: "The site already exists. It needs to work, load faster or do one more thing."
+      icons: [php, javascript, lighthouse]
+      items:
+        - { title: "Bug fixing", text: "White screens, broken checkout, failed forms, layout that falls apart on a phone." }
+        - { title: "New features", text: "Calculators, filters, booking forms, member areas, custom post types." }
+        - { title: "Speed", text: "PageSpeed 90+ is reachable on most sites: images, scripts, caching, fonts." }
+        - { title: "Updates and migrations", text: "PHP, WordPress and plugin updates without downtime. Moves to new hosting." }
     - id: build
       title: "New websites"
       text: "Corporate sites, landing pages and personal brands, from Figma design to launch."
@@ -160,15 +169,6 @@ services_page:
         - { title: "OpenCart stores", text: "Custom modules, size tables, homepage redesigns, version upgrades." }
         - { title: "Product feeds", text: "XML feeds for Google Merchant Center, Meta and marketplaces like Rozetka." }
         - { title: "Catalogue and filters", text: "Attributes, filters, translations and bulk import from Excel or 1C." }
-    - id: improve
-      title: "Fixes and improvements"
-      text: "The site already exists. It needs to work, load faster or do one more thing."
-      icons: [php, javascript, lighthouse]
-      items:
-        - { title: "Bug fixing", text: "White screens, broken checkout, failed forms, layout that falls apart on a phone." }
-        - { title: "New features", text: "Calculators, filters, booking forms, member areas, custom post types." }
-        - { title: "Speed", text: "PageSpeed 90+ is reachable on most sites: images, scripts, caching, fonts." }
-        - { title: "Updates and migrations", text: "PHP, WordPress and plugin updates without downtime. Moves to new hosting." }
     - id: connect
       title: "Integrations"
       text: "The site talks to the tools your business already runs on."
