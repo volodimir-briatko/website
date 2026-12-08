@@ -140,17 +140,17 @@
     en: "Exchange office site with a live rate calculator, a rates table and a one-tap handoff to WhatsApp or Telegram."
     uk: "Сайт обмінника з калькулятором курсу, таблицею курсів і переходом у WhatsApp чи Telegram в один дотик."
 
-- id: flyingfox
-  name: FlyingFox
-  domain: flyingfox.io
-  url: https://flyingfox.io/
+- id: insitu
+  name: INSITU Housing
+  domain: insituhousing.com.au
+  url: https://insituhousing.com.au/
   long: true
   stack: [WordPress, Elementor Pro]
   tags: [wordpress, elementor]
-  sector: { en: "Crypto on-ramp · Canada", uk: "Купівля криптовалюти · Канада" }
+  sector: { en: "Disability housing · Australia", uk: "Житло для людей з інвалідністю · Австралія" }
   desc:
-    en: "Site for a Canadian service that sells crypto for Canadian dollars: how it works, compliance pages and a sign-up path on every screen."
-    uk: "Сайт канадського сервісу купівлі криптовалюти за канадські долари: як це працює, сторінки комплаєнсу та шлях до реєстрації на кожному екрані."
+    en: "Bright, accessible site for a specialist disability housing provider, with a catalogue of homes filtered by region, living arrangement, design category and availability."
+    uk: "Яскравий доступний сайт провайдера спеціалізованого житла для людей з інвалідністю: каталог будинків з фільтрами за регіоном, форматом проживання, категорією й наявністю."
 
 - id: projence
   name: Projence
