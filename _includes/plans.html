@@ -1,0 +1,12 @@
+{%- assign pp = t.pricing_page -%}
+<div class="plans">
+  {%- for p in pp.plans %}
+  <article class="plan{% if p.dark %} plan--dark{% endif %}">
+    <h3 class="plan__name">{{ p.name }}</h3>
+    <p class="plan__price" data-assumed><small>{{ pp.from }}</small>{{ p.price }}</p>
+    <p class="plan__note">{{ p.note }}</p>
+    <ul>{% for x in p.points %}<li>{{ x }}</li>{% endfor %}</ul>
+    <a class="btn {% if p.dark %}btn--accent{% else %}btn--ghost{% endif %}" href="{{ L | append: '/contacts/' | relative_url }}">{{ p.cta }}</a>
+  </article>
+  {%- endfor %}
+</div>

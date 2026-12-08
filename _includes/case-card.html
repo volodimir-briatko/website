@@ -1,0 +1,26 @@
+{%- assign c = include.case -%}
+<article class="case" data-tags="{{ c.tags | join: ' ' }}">
+  <a class="case__link" href="{{ c.url }}" target="_blank" rel="noopener">
+    <div class="frame{% if c.long %} frame--scroll{% endif %}">
+      <div class="frame__bar" aria-hidden="true"><i></i><i></i><i></i><span>{{ c.domain }}</span></div>
+      <div class="frame__view">
+        {%- if c.long %}
+        <img class="frame__long" src="{{ '/assets/work/' | append: c.id | append: '-long.webp' | relative_url }}" alt="{{ c.name }} — {{ c.domain }}" loading="lazy" decoding="async" width="960" height="2133">
+        {%- else %}
+        <img src="{{ '/assets/work/' | append: c.id | append: '.webp' | relative_url }}" alt="{{ c.name }} — {{ c.domain }}" loading="lazy" decoding="async" width="1280" height="800">
+        {%- endif %}
+      </div>
+    </div>
+    <div class="case__body">
+      <div class="case__head">
+        <h3 class="case__name">{{ c.name }}</h3>
+        <span class="case__arrow" aria-hidden="true">↗</span>
+      </div>
+      <p class="case__sector">{{ c.sector[page.lang] }}</p>
+      <p class="case__desc">{{ c.desc[page.lang] }}</p>
+      <ul class="chips" aria-label="Stack">
+        {%- for s in c.stack %}<li>{{ s }}</li>{%- endfor %}
+      </ul>
+    </div>
+  </a>
+</article>

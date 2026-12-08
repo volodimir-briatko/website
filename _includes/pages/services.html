@@ -1,0 +1,44 @@
+{%- assign t = site.data[page.lang] -%}
+{%- if page.lang == 'uk' -%}{%- assign L = '/uk' -%}{%- else -%}{%- assign L = '' -%}{%- endif -%}
+{%- assign sp = t.services_page -%}
+{% include page-hero.html hero=sp.hero %}
+
+<section class="sec" style="padding-top:0" aria-label="{{ sp.hero.crumb }}">
+  <div class="wrap">
+    {%- for g in sp.groups %}
+    <div class="block" id="{{ g.id }}">
+      <div class="block__side">
+        <p class="eyebrow">{% if forloop.index < 10 %}0{% endif %}{{ forloop.index }} / {% if sp.groups.size < 10 %}0{% endif %}{{ sp.groups.size }}</p>
+        <h2>{{ g.title }}</h2>
+        <p>{{ g.text }}</p>
+        <div class="block__icons" aria-hidden="true">{% for i in g.icons %}<img src="{{ '/assets/icons/' | append: i | append: '.svg' | relative_url }}" alt="" width="28" height="28">{% endfor %}</div>
+      </div>
+      <div class="items">
+        {%- for it in g.items %}
+        <div class="item"><h3>{{ it.title }}</h3><p>{{ it.text }}</p></div>
+        {%- endfor %}
+      </div>
+    </div>
+    {%- endfor %}
+  </div>
+</section>
+
+<section class="sec sec--surface" aria-labelledby="sw-title">
+  <div class="wrap">
+    <div class="sec__head">
+      <div>
+        <p class="eyebrow">{{ t.home.work.eyebrow }}</p>
+        <h2 id="sw-title" class="h2">{{ t.home.work.title }} <span class="soft">{{ t.home.work.title_soft }}</span></h2>
+      </div>
+      <a class="more" href="{{ L | append: '/work/' | relative_url }}">{{ t.home.work.more }}</a>
+    </div>
+    {%- assign featured = site.data.cases | where: 'featured', true -%}
+    <div class="cases cases--three">
+      {%- for c in featured limit: 3 offset: 3 %}
+      {% include case-card.html case=c %}
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+{% include close.html %}

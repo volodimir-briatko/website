@@ -1,0 +1,16 @@
+{%- assign t = site.data[page.lang] -%}
+{%- if page.lang == 'uk' -%}{%- assign L = '/uk' -%}{%- else -%}{%- assign L = '' -%}{%- endif -%}
+{% include page-hero.html hero=t.privacy_page.hero %}
+
+<section class="sec" style="padding-top:0" aria-label="{{ t.privacy_page.hero.crumb }}">
+  <div class="wrap">
+    <div class="prose">
+      {%- for b in t.privacy_page.body %}
+      <h2>{{ b.h }}</h2>
+      <p>{{ b.p }}</p>
+      {%- endfor %}
+      <h2>{{ t.contacts_page.mail_label }}</h2>
+      <p><a class="link" href="mailto:{{ site.contact.email }}">{{ site.contact.email }}</a></p>
+    </div>
+  </div>
+</section>

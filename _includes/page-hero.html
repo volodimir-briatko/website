@@ -1,0 +1,16 @@
+{%- assign h = include.hero -%}
+<section class="phero" data-enter aria-labelledby="phero-title">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumbs"><a href="{{ L | append: '/' | relative_url }}">{{ t.ui.home }}</a><span aria-hidden="true">/</span><span>{{ h.crumb }}</span></nav>
+    <p class="eyebrow">{{ h.eyebrow }}</p>
+    <h1 id="phero-title" class="phero__title">{{ h.title }}</h1>
+    <div class="phero__row">
+      <p class="phero__lead">{{ h.lead }}</p>
+      {%- if h.facts %}
+      <dl class="facts facts--compact">
+        {%- for f in h.facts %}<div><dt>{{ f.n }}</dt><dd>{{ f.l }}</dd></div>{%- endfor %}
+      </dl>
+      {%- endif %}
+    </div>
+  </div>
+</section>

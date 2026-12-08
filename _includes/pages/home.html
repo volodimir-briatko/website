@@ -1,0 +1,187 @@
+{%- assign t = site.data[page.lang] -%}
+{%- if page.lang == 'uk' -%}{%- assign L = '/uk' -%}{%- else -%}{%- assign L = '' -%}{%- endif -%}
+{%- assign h = t.home -%}
+{%- assign featured = site.data.cases | where: 'featured', true -%}
+
+<section class="hero" data-enter aria-labelledby="hero-title">
+  <div class="wrap">
+    <p class="eyebrow">{{ h.hero.eyebrow }}</p>
+    <h1 id="hero-title" class="hero__title">{{ h.hero.title_a }} <em>{{ h.hero.title_em }}</em> {{ h.hero.title_b }}</h1>
+    <div class="hero__row">
+      <div>
+        <p class="hero__lead">{{ h.hero.lead }}</p>
+        <div class="btn-row">
+          <a class="btn btn--primary btn--lg" href="https://t.me/{{ site.contact.telegram }}" target="_blank" rel="noopener"><img src="{{ '/assets/icons/telegram.svg' | relative_url }}" alt="" width="20" height="20"> {{ t.ui.cta_telegram }}</a>
+          <a class="btn btn--ghost btn--lg" href="{{ L | append: '/work/' | relative_url }}">{{ h.hero.cta2 }}</a>
+        </div>
+      </div>
+      <dl class="facts">
+        {%- for f in h.hero.facts %}<div><dt>{{ f.n }}</dt><dd>{{ f.l }}</dd></div>{%- endfor %}
+      </dl>
+    </div>
+    <div class="hero__shots">
+      {%- for c in featured limit: 3 %}
+      <a class="enter-item" href="{{ c.url }}" target="_blank" rel="noopener" aria-label="{{ c.name }} — {{ c.domain }}">
+        <div class="frame frame--scroll">
+          <div class="frame__bar" aria-hidden="true"><i></i><i></i><i></i><span>{{ c.domain }}</span></div>
+          <div class="frame__view"><img class="frame__long" src="{{ '/assets/work/' | append: c.id | append: '-long.webp' | relative_url }}" alt="{{ c.name }}" width="960" height="2133"{% if forloop.first %} fetchpriority="high"{% else %} loading="lazy"{% endif %}></div>
+        </div>
+      </a>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="sec sec--tight" aria-labelledby="pf-title">
+  <div class="wrap">
+    <div class="sec__head">
+      <div>
+        <p class="eyebrow">{{ h.platforms.eyebrow }}</p>
+        <h2 id="pf-title" class="h2">{{ h.platforms.title }}</h2>
+      </div>
+      <a class="more" href="{{ L | append: '/platforms/' | relative_url }}">{{ t.nav[2].label }}</a>
+    </div>
+    <ul class="logos">
+      {%- assign logos = "wordpress:WordPress,woocommerce:WooCommerce,OC:OpenCart,elementor:Elementor,gutenberg:Gutenberg,framer:Framer,webflow:Webflow,hubspot:HubSpot,figma:Figma,gsap:GSAP,shopify:Shopify,react:React" | split: ',' -%}
+      {%- for l in logos %}{%- assign p = l | split: ':' -%}
+      <li>{% if p[0] == 'OC' %}<span class="glyph" aria-hidden="true">OC</span>{% else %}<img src="{{ '/assets/icons/' | append: p[0] | append: '.svg' | relative_url }}" alt="" width="26" height="26">{% endif %}{{ p[1] }}</li>
+      {%- endfor %}
+    </ul>
+  </div>
+</section>
+
+<section class="sec" aria-labelledby="svc-title">
+  <div class="wrap">
+    <div class="sec__head">
+      <div>
+        <p class="eyebrow">{{ h.services.eyebrow }}</p>
+        <h2 id="svc-title" class="h2">{{ h.services.title }} <span class="soft">{{ h.services.title_soft }}</span></h2>
+      </div>
+      <p class="lead">{{ h.services.lead }}</p>
+    </div>
+    <div class="svc-grid">
+      {%- for s in h.services.items %}
+      <a class="svc{% if forloop.index == 3 %} svc--feature{% endif %}" href="{{ L | append: '/services/' | append: s.anchor | relative_url }}">
+        <span class="svc__num">{% if forloop.index < 10 %}0{% endif %}{{ forloop.index }}</span>
+        {%- if s.icons.size > 0 %}<span class="svc__icons" aria-hidden="true">{% for i in s.icons %}<img src="{{ '/assets/icons/' | append: i | append: '.svg' | relative_url }}" alt="" width="22" height="22">{% endfor %}</span>{% endif %}
+        <h3 class="svc__title">{{ s.title }}</h3>
+        <p class="svc__text">{{ s.text }}</p>
+        <span class="svc__go" aria-hidden="true">→</span>
+      </a>
+      {%- endfor %}
+    </div>
+    <div class="sec__foot">
+      <span class="mono" style="color:var(--muted);font-size:.85rem">{{ h.services.items.size }} / {{ h.services.items.size }}</span>
+      <a class="more" href="{{ L | append: '/services/' | relative_url }}">{{ h.services.more }}</a>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec--surface" aria-labelledby="work-title">
+  <div class="wrap">
+    <div class="sec__head">
+      <div>
+        <p class="eyebrow">{{ h.work.eyebrow }}</p>
+        <h2 id="work-title" class="h2">{{ h.work.title }} <span class="soft">{{ h.work.title_soft }}</span></h2>
+      </div>
+      <p class="lead">{{ h.work.lead }}</p>
+    </div>
+    <div class="cases">
+      {%- for c in featured offset: 0 limit: 6 %}
+      {% include case-card.html case=c %}
+      {%- endfor %}
+    </div>
+    <div class="sec__foot">
+      <span class="mono" style="color:var(--muted);font-size:.85rem">06 / {{ site.data.cases.size }}</span>
+      <a class="btn btn--primary" href="{{ L | append: '/work/' | relative_url }}">{{ h.work.more }}</a>
+    </div>
+  </div>
+</section>
+
+<section class="statement" aria-label="{{ h.statement.name }}">
+  <div class="wrap">
+    <p class="statement__text" data-words data-highlight="{{ h.statement.highlight }}">{{ h.statement.text }}</p>
+    <div class="statement__sign">
+      <span class="statement__avatar" aria-hidden="true">V</span>
+      <div><strong>{{ h.statement.name }}</strong><span>{{ h.statement.role }}</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec--dark" aria-labelledby="code-title">
+  <div class="wrap">
+    <div class="sec__head">
+      <div>
+        <p class="eyebrow eyebrow--dark">{{ h.code.eyebrow }}</p>
+        <h2 id="code-title" class="h2">{{ h.code.title }} <span class="soft">{{ h.code.title_soft }}</span></h2>
+      </div>
+      <p class="lead">{{ h.code.lead }}</p>
+    </div>
+    <div class="code-grid">
+      {%- for c in h.code.items %}
+      <a class="code-card" href="{{ c.href }}" target="_blank" rel="noopener">
+        <span class="code-card__tag">{{ c.tag }}</span>
+        <pre aria-hidden="true">{{ c.code }}</pre>
+        <h3>{{ c.title }}</h3>
+        <p>{{ c.text }}</p>
+        <span class="more">{{ c.link }}</span>
+      </a>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="sec" aria-labelledby="proc-title">
+  <div class="wrap">
+    <div class="sec__head">
+      <div>
+        <p class="eyebrow">{{ h.process.eyebrow }}</p>
+        <h2 id="proc-title" class="h2">{{ h.process.title }} <span class="soft">{{ h.process.title_soft }}</span></h2>
+      </div>
+      <a class="more" href="{{ L | append: '/process/' | relative_url }}">{{ h.process.more }}</a>
+    </div>
+    <ol class="steps">
+      {%- for s in h.process.steps %}
+      <li class="step">
+        <span class="step__n"><span>{{ s.n }}</span><span>{{ s.time }}</span></span>
+        <h3>{{ s.title }}</h3>
+        <p>{{ s.text }}</p>
+      </li>
+      {%- endfor %}
+    </ol>
+  </div>
+</section>
+
+<section class="sec sec--surface" aria-labelledby="price-title">
+  <div class="wrap">
+    <div class="sec__head">
+      <div>
+        <p class="eyebrow">{{ h.pricing.eyebrow }}</p>
+        <h2 id="price-title" class="h2">{{ h.pricing.title }} <span class="soft">{{ h.pricing.title_soft }}</span></h2>
+      </div>
+      <p class="lead">{{ h.pricing.lead }}</p>
+    </div>
+    {% include plans.html %}
+    <div class="sec__foot">
+      <span class="mono" style="color:var(--muted);font-size:.85rem">USD · EUR · UAH</span>
+      <a class="more" href="{{ L | append: '/pricing/' | relative_url }}">{{ h.pricing.more }}</a>
+    </div>
+  </div>
+</section>
+
+<section class="sec" aria-labelledby="faq-title">
+  <div class="wrap faq-layout">
+    <div>
+      <p class="eyebrow">{{ h.faq.eyebrow }}</p>
+      <h2 id="faq-title" class="h2">{{ h.faq.title }}</h2>
+      <p style="margin-top:28px"><a class="more" href="{{ L | append: '/faq/' | relative_url }}">{{ h.faq.more }}</a></p>
+    </div>
+    <div class="faq">
+      {%- for f in t.faq limit: 5 %}
+      <details><summary>{{ f.q }}</summary><p>{{ f.a }}</p></details>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+{% include close.html %}

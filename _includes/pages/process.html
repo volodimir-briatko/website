@@ -1,0 +1,35 @@
+{%- assign t = site.data[page.lang] -%}
+{%- if page.lang == 'uk' -%}{%- assign L = '/uk' -%}{%- else -%}{%- assign L = '' -%}{%- endif -%}
+{%- assign pp = t.process_page -%}
+{% include page-hero.html hero=pp.hero %}
+
+<section class="sec" style="padding-top:0" aria-label="{{ pp.hero.crumb }}">
+  <div class="wrap">
+    <ol class="steps steps--six">
+      {%- for s in pp.steps %}
+      <li class="step">
+        <span class="step__n"><span>{{ s.n }}</span><span>{{ s.time }}</span></span>
+        <h2 style="font-size:1.5rem;margin-top:28px;letter-spacing:-.025em">{{ s.title }}</h2>
+        <p>{{ s.text }}</p>
+        <ul>{% for x in s.points %}<li>{{ x }}</li>{% endfor %}</ul>
+      </li>
+      {%- endfor %}
+    </ol>
+  </div>
+</section>
+
+<section class="sec sec--dark" aria-labelledby="get-title">
+  <div class="wrap">
+    <div class="sec__head sec__head--stack">
+      <p class="eyebrow eyebrow--dark">{{ pp.get.eyebrow }}</p>
+      <h2 id="get-title" class="h2">{{ pp.get.title }}</h2>
+    </div>
+    <div class="values">
+      {%- for v in pp.get.items %}
+      <div class="value"><span class="value__n">0{{ forloop.index }}</span><h3>{{ v.title }}</h3><p>{{ v.text }}</p></div>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+{% include close.html %}

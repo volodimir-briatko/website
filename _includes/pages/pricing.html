@@ -1,0 +1,35 @@
+{%- assign t = site.data[page.lang] -%}
+{%- if page.lang == 'uk' -%}{%- assign L = '/uk' -%}{%- else -%}{%- assign L = '' -%}{%- endif -%}
+{%- assign pp = t.pricing_page -%}
+{% include page-hero.html hero=pp.hero %}
+
+<section class="sec" style="padding-top:0" aria-label="{{ pp.hero.crumb }}">
+  <div class="wrap">
+    {% include plans.html %}
+    <div class="plans plans--four" style="margin-top:var(--gap)">
+      {%- for p in pp.small %}
+      <article class="plan">
+        <h2 class="plan__name">{{ p.name }}</h2>
+        <p class="plan__price" data-assumed style="font-size:clamp(1.8rem,2.6vw,2.3rem)"><small>{{ pp.from }}</small>{{ p.price }}</p>
+        <p class="plan__note">{{ p.note }}</p>
+      </article>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="sec sec--surface" aria-labelledby="fac-title">
+  <div class="wrap">
+    <div class="sec__head sec__head--stack">
+      <p class="eyebrow">{{ pp.factors.eyebrow }}</p>
+      <h2 id="fac-title" class="h2">{{ pp.factors.title }}</h2>
+    </div>
+    <ol class="steps">
+      {%- for s in pp.factors.items %}
+      <li class="step"><span class="step__n"><span>0{{ forloop.index }}</span></span><h3>{{ s.title }}</h3><p>{{ s.text }}</p></li>
+      {%- endfor %}
+    </ol>
+  </div>
+</section>
+
+{% include close.html %}

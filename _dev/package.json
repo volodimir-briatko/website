@@ -1,0 +1,14 @@
+{
+  "name": "studio-site-preview",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "preview": "node build.mjs --serve"
+  },
+  "dependencies": {
+    "gray-matter": "^4.0.3",
+    "js-yaml": "^4.1.0",
+    "liquidjs": "^10.19.0"
+  }
+}

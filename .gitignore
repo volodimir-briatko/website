@@ -1,0 +1,6 @@
+_site/
+.jekyll-cache/
+_dev/node_modules/
+_dev/_site/
+.taste-skill/
+.claude/

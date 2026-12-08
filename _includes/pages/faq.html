@@ -1,0 +1,15 @@
+{%- assign t = site.data[page.lang] -%}
+{%- if page.lang == 'uk' -%}{%- assign L = '/uk' -%}{%- else -%}{%- assign L = '' -%}{%- endif -%}
+{% include page-hero.html hero=t.faq_page.hero %}
+
+<section class="sec" style="padding-top:0" aria-label="{{ t.faq_page.hero.crumb }}">
+  <div class="wrap">
+    <div class="faq">
+      {%- for f in t.faq %}
+      <details{% if forloop.first %} open{% endif %}><summary>{{ f.q }}</summary><p>{{ f.a }}</p></details>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+{% include close.html %}

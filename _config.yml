@@ -1,0 +1,29 @@
+# ---------------------------------------------------------------
+#  Studio site — Jekyll / GitHub Pages
+#  The studio name is not final: change brand_name / brand_tail here
+#  and it updates the header, footer, titles and share tags everywhere.
+# ---------------------------------------------------------------
+brand_name: "Briatko"
+brand_tail: "studio"
+title: "Briatko Studio"
+
+# Repo named volodimir-briatko.github.io -> keep baseurl "".
+# Any other repo name (e.g. "studio") -> baseurl: "/studio".
+url: "https://volodimir-briatko.github.io"
+baseurl: ""
+
+contact:
+  telegram: "volodimirbryatko"
+  email: "volodimirbryatko@gmail.com"
+  github: "https://github.com/volodimir-briatko"
+
+since: 2008
+
+markdown: kramdown
+permalink: pretty
+exclude:
+  - _dev
+  - README.md
+  - node_modules
+  - Gemfile
+  - Gemfile.lock

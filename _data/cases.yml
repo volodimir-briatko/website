@@ -1,0 +1,189 @@
+# Case studies. img = first screen (assets/work/<id>.webp), long = full-page scroll on hover.
+# tags drive the filter on /work/: wordpress, elementor, custom, framer, ecommerce, animation
+# featured: true -> shown on the home page (in this order).
+
+- id: dept5
+  name: Dept5
+  domain: dept5.com
+  url: https://dept5.com/
+  long: true
+  featured: true
+  stack: [WordPress, Custom theme, Gutenberg]
+  tags: [wordpress, custom]
+  sector: { en: "Digital production", uk: "Цифровий продакшн" }
+  desc:
+    en: "Dark, type-led site for a production house that ships banners, video and motion for big launches. Custom theme, every section an editable Gutenberg block."
+    uk: "Темний, побудований на типографіці сайт для продакшну, що робить банери, відео та моушн для великих запусків. Власна тема, кожна секція — редагований блок Gutenberg."
+
+- id: vidicorp
+  name: Vidi Corp
+  domain: vidi-corp.com
+  url: https://vidi-corp.com/
+  long: true
+  featured: true
+  stack: [WordPress, Custom theme, GSAP]
+  tags: [wordpress, custom, animation]
+  sector: { en: "BI consultancy · UK", uk: "BI-консалтинг · Велика Британія" }
+  desc:
+    en: "Custom theme for a Power BI and automation consultancy. GSAP motion, Gutenberg blocks and a 90+ Google PageSpeed score on a content-heavy site."
+    uk: "Власна тема для консалтингу з Power BI та автоматизації. Анімації GSAP, блоки Gutenberg і 90+ балів Google PageSpeed на сайті з великою кількістю контенту."
+
+- id: madeforperu
+  name: Made for Peru
+  domain: madeforperu.com
+  url: https://madeforperu.com/
+  long: true
+  featured: true
+  stack: [WordPress, Custom theme]
+  tags: [wordpress, custom]
+  sector: { en: "Luxury travel · Peru", uk: "Люкс-туризм · Перу" }
+  desc:
+    en: "Editorial site for private wellness journeys: serif type, wide landscapes and a journey catalogue the team edits without a developer."
+    uk: "Редакційний сайт для приватних wellness-подорожей: антиква, широкі пейзажі й каталог турів, який команда редагує без розробника."
+
+- id: houseofcampaigns
+  name: House of Campaigns
+  domain: houseofcampaigns.com
+  url: https://houseofcampaigns.com/
+  long: true
+  featured: true
+  stack: [WordPress, Elementor Pro, Custom plugin]
+  tags: [wordpress, elementor, custom]
+  sector: { en: "Campaign agency · Netherlands", uk: "Рекламна агенція · Нідерланди" }
+  desc:
+    en: "Agency site plus a custom projects plugin: a filterable gallery of hundreds of campaigns by format, loaded with Ajax."
+    uk: "Сайт агенції та власний плагін проєктів: галерея сотень кампаній з фільтрами за форматом, підвантаження через Ajax."
+
+- id: fortunecookie
+  name: Fortune Cookie Supplies
+  domain: fortunecookiesupplies.co.uk
+  url: https://www.fortunecookiesupplies.co.uk/
+  long: true
+  featured: true
+  stack: [Framer]
+  tags: [framer]
+  sector: { en: "Branded products · UK", uk: "Брендована продукція · Велика Британія" }
+  desc:
+    en: "Loud, red Framer site for branded fortune cookies, with a client logo wall and a quote request that goes straight to sales."
+    uk: "Яскравий червоний сайт на Framer для брендованого печива з передбаченнями: стіна логотипів клієнтів і запит ціни, що одразу йде в продажі."
+
+- id: telesh
+  name: Telesh Law Practice
+  domain: telesh.com.ua
+  url: https://www.telesh.com.ua/
+  long: true
+  featured: true
+  stack: [WordPress, Custom theme]
+  tags: [wordpress, custom]
+  sector: { en: "Law practice · Ukraine", uk: "Адвокатська практика · Україна" }
+  desc:
+    en: "Black-and-gold personal brand site for a Ukrainian attorney: practice areas, cases and a consultation request on every screen."
+    uk: "Персональний сайт адвокатки в чорному із золотом: напрями практики, кейси та запис на консультацію на кожному екрані."
+
+- id: backflip
+  name: Backflip Media
+  domain: backflip.media
+  url: https://backflip.media/
+  long: true
+  stack: [WordPress, Elementor Pro, GSAP, Lottie]
+  tags: [wordpress, elementor, animation]
+  sector: { en: "B2B event advertising", uk: "Реклама B2B-подій" }
+  desc:
+    en: "Elementor Pro site for a B2B events ad agency, with GSAP and Lottie animations through the offer."
+    uk: "Сайт на Elementor Pro для агенції реклами B2B-подій, з анімаціями GSAP і Lottie по всій пропозиції."
+
+- id: vivenda
+  name: Vivenda Homes
+  domain: vivendahomes.com
+  url: https://vivendahomes.com/
+  long: true
+  stack: [WordPress, Gutenberg]
+  tags: [wordpress, custom]
+  sector: { en: "Home builder", uk: "Будівельна компанія" }
+  desc:
+    en: "Warm, photo-led site for a home builder, built entirely from Gutenberg blocks so the team edits pages without a developer."
+    uk: "Теплий сайт на фотографіях для будівельної компанії, повністю з блоків Gutenberg — команда редагує сторінки без розробника."
+
+- id: mcguigan
+  name: McGuigan House
+  domain: mcguiganhouse.com.au
+  url: https://mcguiganhouse.com.au/
+  long: true
+  stack: [WordPress, Elementor Pro]
+  tags: [wordpress, elementor]
+  sector: { en: "Private estate · Australia", uk: "Приватна садиба · Австралія" }
+  desc:
+    en: "Stays, weddings and events for a Hunter Valley estate, with a date search for bookings right in the first screen."
+    uk: "Проживання, весілля та події для садиби в Гантер-Веллі, з пошуком дат для бронювання прямо на першому екрані."
+
+- id: withstand
+  name: Withstand Lawyers
+  domain: withstandlawyers.com.au
+  url: https://www.withstandlawyers.com.au/
+  long: true
+  stack: [WordPress, Elementor Pro]
+  tags: [wordpress, elementor]
+  sector: { en: "Personal injury law · Australia", uk: "Юридична фірма · Австралія" }
+  desc:
+    en: "Lead-focused law firm site: claim types, reviews and a free assessment form for two states."
+    uk: "Сайт юридичної фірми, заточений на заявки: типи справ, відгуки й форма безкоштовної оцінки для двох штатів."
+
+- id: goodfeet
+  name: The Good Feet Store
+  domain: goodfeetstore.com.au
+  url: https://goodfeetstore.com.au/
+  long: true
+  stack: [WordPress, Elementor Pro]
+  tags: [wordpress, elementor, ecommerce]
+  sector: { en: "Retail store · Australia", uk: "Магазин · Австралія" }
+  desc:
+    en: "Storefront for arch supports: product grid by concern, bundles and a store-wide offer bar."
+    uk: "Вітрина ортопедичних устілок: товари за проблемою, набори та акційна смуга на всьому сайті."
+
+- id: arterie
+  name: The Arterie
+  domain: thearterie.com
+  url: https://thearterie.com/
+  long: true
+  stack: [WordPress, Elementor Pro]
+  tags: [wordpress, elementor]
+  sector: { en: "Key-art agency", uk: "Креативна агенція" }
+  desc:
+    en: "Portfolio for a key-art agency behind film and streaming posters: a dense poster wall and a showreel up front."
+    uk: "Портфоліо агенції, що робить постери для кіно та стримінгів: щільна стіна постерів і шоурил на першому екрані."
+
+- id: calimingo
+  name: Calimingo
+  domain: calimingo.com
+  url: https://calimingo.com/
+  long: false
+  stack: [WordPress, Divi]
+  tags: [wordpress]
+  sector: { en: "Pool builder · California", uk: "Будівництво басейнів · Каліфорнія" }
+  desc:
+    en: "Divi site for a California pool and backyard builder: project gallery, financing and a quote request."
+    uk: "Сайт на Divi для будівельника басейнів у Каліфорнії: галерея проєктів, фінансування та запит кошторису."
+
+- id: gensol
+  name: Gensol
+  domain: gensoldev.com
+  url: https://gensoldev.com
+  long: false
+  stack: [SPA, JavaScript, Animations]
+  tags: [custom, animation]
+  sector: { en: "IT product studio", uk: "IT-студія продуктів" }
+  desc:
+    en: "Single-page app for an IT product studio: full-screen scenes and animated type, no page reloads."
+    uk: "Односторінковий застосунок для IT-студії: повноекранні сцени та анімована типографіка без перезавантажень."
+
+- id: catexchange
+  name: Cat Exchange
+  domain: cat-exchange.com
+  url: https://cat-exchange.com/
+  long: true
+  stack: [Custom code, JavaScript]
+  tags: [custom]
+  sector: { en: "Currency exchange · Thailand", uk: "Обмін валют · Таїланд" }
+  desc:
+    en: "Exchange office site with a live rate calculator, a rates table and a one-tap handoff to WhatsApp or Telegram."
+    uk: "Сайт обмінника з калькулятором курсу, таблицею курсів і переходом у WhatsApp чи Telegram в один дотик."
