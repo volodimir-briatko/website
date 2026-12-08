@@ -1,16 +1,16 @@
 # ---------------------------------------------------------------
 #  Studio site — Jekyll / GitHub Pages
-#  The studio name is not final: change brand_name / brand_tail here
-#  and it updates the header, footer, titles and share tags everywhere.
+#  Studio name: brand_name + brand_tail make the wordmark "Webkuznia".
+#  Changing them updates the header, footer, titles and share tags.
 # ---------------------------------------------------------------
-brand_name: "Briatko"
-brand_tail: "studio"
-title: "Briatko Studio"
+brand_name: "Web"
+brand_tail: "kuznia"
+title: "WebKuznia"
 
-# Repo "website" -> https://volodimir-briatko.github.io/website/
+# Repo webkuznia/webkuznia.github.io -> https://webkuznia.github.io/ (baseurl "")
 # Any other repo name (e.g. "studio") -> baseurl: "/studio".
-url: "https://volodimir-briatko.github.io"
-baseurl: "/website"
+url: "https://webkuznia.github.io"
+baseurl: ""
 
 contact:
   telegram: "volodimirbryatko"

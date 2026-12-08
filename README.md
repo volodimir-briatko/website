@@ -25,8 +25,8 @@
 
 ## Публикация на GitHub Pages
 
-- Сейчас репозиторий `website`, `baseurl: "/website"`, сайт: `https://volodimir-briatko.github.io/website/`.
-- Если переименуете репозиторий в `volodimir-briatko.github.io`, поставьте `baseurl: ""`.
+- Репозиторий `webkuznia/webkuznia.github.io`, `baseurl: ""`, сайт: `https://webkuznia.github.io/`.
+- Репозиторий с другим именем (например `website`): `baseurl: "/website"`.
 - Settings → Pages → Deploy from a branch → `main` / root. Jekyll GitHub соберёт сам.
 
 ## Локальный просмотр без Ruby
@@ -41,5 +41,5 @@ npm run preview
 
 ## Что заполнить до запуска
 
-- Название и логотип: `brand_name` / `brand_tail` в `_config.yml`, `assets/favicon.svg`, `assets/share.jpg`.
+- Логотип: `assets/logo/` (SVG + аватар 512 px для GitHub), знак в шапке: `_includes/logo-mark.html`.
 - Цены в `pricing_page` — ориентировочные, поставьте свои.
